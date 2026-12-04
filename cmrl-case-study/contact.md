@@ -12,5 +12,5 @@
 - Third-party SDK integration
 - Mobile application maintenance
 
-**GitHub:** Add your GitHub profile URL here
-**LinkedIn:** Add your LinkedIn profile URL here
+**GitHub:** https://github.com/vamsinadhkale/mobile-application-engineer-portfolio
+**LinkedIn:** www.linkedin.com/in/vamsi-nadh-8176512b2
