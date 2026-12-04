@@ -2,7 +2,7 @@ Vamsi Nadh
 
 Mobile Application Engineer | React Native | Android & iOS
 
-I am a Mobile Application Engineer with 2.5 years of professional experience building and contributing to cross-platform mobile applications using React Native.
+I am a Mobile Application Engineer with 3 years of professional experience building and contributing to cross-platform mobile applications using React Native.
 
 I specialize in developing mobile features, integrating REST APIs and third-party SDKs, and supporting production applications across Android and iOS.
 
